@@ -1,0 +1,1 @@
+Both cores model 32 registers, a 32-bit PC, 64 KiB little-endian memory and aligned 32-bit instruction fetch. ECALL and EBREAK terminate simulation by convention. Cache and predictor modules are standalone.
