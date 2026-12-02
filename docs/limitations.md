@@ -1,0 +1,1 @@
+Functional interpretation only. No cycle-accurate pipeline, privileged execution, interrupts, CSR, ELF loader or compressed instructions. Cache and predictor models are not yet integrated. Full ISA compliance has not been established.
