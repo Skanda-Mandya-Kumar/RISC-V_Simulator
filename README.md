@@ -6,17 +6,23 @@ An educational computer architecture project exploring instruction decoding, arc
 
 ![Simulator system architecture](docs/architecture.svg)
 
+
+
+
+
+
+
 ## Motivation
 
-I wanted to understand what happens between a compiled instruction and the architectural state it changes, rather than treating the processor as a black box.
+I wanted to stop treating instructions as a black box and follow what actually happens from machine code to register and memory updates.
 
 ## Problem Statement
 
-An ISA defines visible behavior, but decoding, sign extension, memory alignment and control flow must agree across implementations.
+Decoding, immediate generation, alignment and control flow must preserve ISA semantics.
 
 ## Project Objectives
 
-Explore RV32I execution semantics and compare independent Python and C++ models; distinguish functional correctness from cache and predictor modeling.
+Explore RV32I execution with independent Python and C++ implementations.
 
 ## Highlights
 
