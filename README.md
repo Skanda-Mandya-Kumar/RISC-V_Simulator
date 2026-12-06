@@ -6,6 +6,18 @@ An educational computer architecture project exploring instruction decoding, arc
 
 ![Simulator system architecture](docs/architecture.svg)
 
+## Motivation
+
+I wanted to understand what happens between a compiled instruction and the architectural state it changes, rather than treating the processor as a black box.
+
+## Problem Statement
+
+An ISA defines visible behavior, but decoding, sign extension, memory alignment and control flow must agree across implementations.
+
+## Project Objectives
+
+Explore RV32I execution semantics and compare independent Python and C++ models; distinguish functional correctness from cache and predictor modeling.
+
 ## Highlights
 
 - Independent Python and C++17 functional execution engines.
